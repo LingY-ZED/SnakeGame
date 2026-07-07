@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="game-shell" aria-label="Snake game">
+        <header class="topbar">
+          <div>
+            <h1>贪吃蛇</h1>
+            <p>方向键或 WASD 移动，空格暂停。</p>
+          </div>
+          <div class="scoreboard" aria-live="polite">
+            <span>得分</span>
+            <strong id="score">0</strong>
+          </div>
+        </header>
+
+        <div class="canvas-wrap">
+          <canvas id="gameCanvas" width="480" height="480" aria-label="Game board"></canvas>
+          <div id="overlay" class="overlay">
+            <h2 id="overlayTitle">准备开始</h2>
+            <p id="overlayText">点击开始游戏，吃到食物即可得分。</p>
+            <button id="restartButton" type="button">开始游戏</button>
+          </div>
+        </div>
+
+        <footer class="controls">
+          <button class="control-button" type="button" data-direction="up" aria-label="Up">↑</button>
+          <div class="control-row">
+            <button class="control-button" type="button" data-direction="left" aria-label="Left">←</button>
+            <button class="control-button" type="button" data-direction="down" aria-label="Down">↓</button>
+            <button class="control-button" type="button" data-direction="right" aria-label="Right">→</button>
+          </div>
+        </footer>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
